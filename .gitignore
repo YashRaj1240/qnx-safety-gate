@@ -1,0 +1,8 @@
+build/
+qnx_vm/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.core
+.DS_Store

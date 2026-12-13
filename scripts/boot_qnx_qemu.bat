@@ -1,0 +1,3 @@
+@echo off
+echo Booting QNX SDP 8.0 x86_64 in QEMU via WSL2 (SSH forwarded on port 2222)...
+wsl -d Ubuntu -u root -e bash -lc "sed -i 's/\r$//' /mnt/c/Yashs_Project/qnx-safety-gate/scripts/boot_qnx_qemu.sh && exec /mnt/c/Yashs_Project/qnx-safety-gate/scripts/boot_qnx_qemu.sh"
