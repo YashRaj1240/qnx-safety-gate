@@ -79,11 +79,3 @@ python -m unittest discover -s tests -v
 ```
 
 ---
-
-## < 3-Minute YouTube Demo Script
-1. **0:00–0:25 (Hook):** Show an in-car AI agent attempting to unlock doors/pop the trunk at 95 km/h. Explain why LLMs cannot directly control vehicle actuators.
-2. **0:25–1:05 (QNX Architecture):** Walk through `/dev/safety_gate` (`resmgr_attach`, `pulse_attach`, `slog2f`) and native `MsgSend`/`MsgReceive` IPC in `src/`.
-3. **1:05–2:25 (Live QEMU + Cockpit Demo):**
-   - Start `safety_supervisor` inside QNX 8.0 QEMU.
-   - Show parked `OPEN_TRUNK` -> `ALLOW` (~54–77µs warm on QNX QEMU), switch to `95 km/h (D)`, trigger prompt injection -> `HARD_DENY`, trigger 14x AI tool-flood -> `RATE_LIMITED`, and click **Crash `/dev/safety_gate`** -> instant millisecond recovery (`SELF_HEALED`) + `slog2info`.
-4. **2:25–2:50 (Codelab & Impact):** Highlight [CODELAB.md](./CODELAB.md), MIT license, and Raspberry Pi 5 `aarch64le` support.
